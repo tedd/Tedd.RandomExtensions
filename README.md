@@ -24,3 +24,7 @@ long val6 = rnd.NextInt64();
 ulong val7 = rnd.NextUInt64();
 float val8 = rnd.NextFloat();
 ```
+
+## License
+
+Distributed under the [Apache License, Version 2.0](LICENSE). Earlier versions retain their original licenses.
